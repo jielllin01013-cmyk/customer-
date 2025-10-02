@@ -1,0 +1,5 @@
+body { font-family: Arial; background: #fff7e6; padding: 20px; }
+h1 { color: #d35400; }
+form label { display:block; margin:5px 0; }
+button { padding:10px 20px; background:#e67e22; color:white; border:none; cursor:pointer; }
+button:hover { background:#d35400; }

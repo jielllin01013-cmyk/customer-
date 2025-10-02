@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>客人點餐</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>菜單</h1>
+  <form id="orderForm">
+    <h2>主菜 (20元)</h2>
+    <label><input type="checkbox" value="花椰菜"> 花椰菜</label>
+    <label><input type="checkbox" value="玉米"> 玉米</label>
+    <label><input type="checkbox" value="苦瓜"> 苦瓜</label>
+    <label><input type="checkbox" value="小白菜"> 小白菜</label>
+    <label><input type="checkbox" value="番茄"> 番茄</label>
+
+    <h2>副餐 (15元)</h2>
+    <label><input type="checkbox" value="雞塊"> 雞塊</label>
+    <label><input type="checkbox" value="薯條"> 薯條</label>
+    <label><input type="checkbox" value="爆米花"> 爆米花</label>
+
+    <h2>飲料</h2>
+    <label><input type="checkbox" value="1個冰塊"> 1個冰塊</label>
+    <label><input type="checkbox" value="2個冰塊"> 2個冰塊</label>
+
+    <h2>加購</h2>
+    <label><input type="checkbox" value="三明治"> 三明治 (25元)</label>
+    <label><input type="checkbox" value="餅乾"> 餅乾 (15元)</label>
+    <label><input type="checkbox" value="礦泉水"> 礦泉水 (20元)</label>
+    <label><input type="checkbox" value="雞蛋"> 雞蛋 (10元)</label>
+    <label><input type="checkbox" value="魚罐頭"> 魚罐頭 (35元)</label>
+
+    <h2>水果</h2>
+    <label><input type="checkbox" value="香蕉"> 香蕉 (15元)</label>
+    <label><input type="checkbox" value="蘋果"> 蘋果 (20元)</label>
+    <label><input type="checkbox" value="草莓"> 草莓 (25元)</label>
+    <label><input type="checkbox" value="橘子"> 橘子 (18元)</label>
+    <label><input type="checkbox" value="葡萄"> 葡萄 (30元)</label>
+    <label><input type="checkbox" value="哈密瓜"> 哈密瓜 (40元)</label>
+
+    <h2>甜點</h2>
+    <label><input type="checkbox" value="冰淇淋"> 冰淇淋 (30元)</label>
+
+    <br><br>
+    <button type="submit">送出訂單</button>
+  </form>
+
+  <p id="successMsg" style="display:none; color:green; font-size:20px;">✅ 點餐成功！稍後 1-3 分鐘，謝謝 😊</p>
+
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
